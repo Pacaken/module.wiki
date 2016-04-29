@@ -1,4 +1,9 @@
 Welcome to the module wiki!
-1) New ticket = new branch.
-2) Name of branch is ticket number.
-3) Commit name = ticket name.
+New ticket steps:
+1) New ticket = new branch. Name of branch is ticket number. Example: git checkout -b M1
+2) Commit name = ticket name. Example: git commit -am'M1 bla-bla-bla'
+
+git pull origin branch_name
+
+git push origin branch_name
+
