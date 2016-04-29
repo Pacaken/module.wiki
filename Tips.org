@@ -1,0 +1,25 @@
+** New ticket steps:
+1) New ticket = new branch. Name of branch is ticket number. Example: git checkout -b M1
+2) Commit name = ticket name. Example: git commit -am'M1 bla-bla-bla'
+
+** Git tips:
+
+git add . - add all changes to commit.
+
+git add changed_file_name - add specified changed file to commit.
+
+git pull origin branch_name - pull changes from remote repository.
+
+git push origin branch_name - push your changes to remote repository.
+
+git branch -D branch_name - remove branch from LOCAL repository.
+
+git checkout branch_name - change branch.
+
+git checkout commit_sha - go to the specified commit.
+
+git reset --soft HEAD^ - reset last commit, but leaves all your changed files from this commit.
+
+git reset --soft sha_commit - reset specified commit(by sha commit), but leaves all your changed files from this commit.
+
+*THIS USE VERY CAREFUL*: git pu_sh ori_gin branch__name --force - use this command after git reset --soft for pushing your changes to the remote repository.(specially placed this command with errors)* Please, do not forget to specify branch!*
