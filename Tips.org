@@ -22,4 +22,4 @@ git reset --soft HEAD^ - reset last commit, but leaves all your changed files fr
 
 git reset --soft sha_commit - reset specified commit(by sha commit), but leaves all your changed files from this commit.
 
-*THIS USE VERY CAREFUL*: git pu_sh ori_gin branch__name --force - use this command after git reset --soft for pushing your changes to the remote repository.(specially placed this command with errors)* Please, do not forget to specify branch!*
+*THIS USE VERY CAREFUL*: git pu_sh ori_gin branch__name --force - use this command after git reset --soft for pushing your changes to the remote repository. Specially placed this command with errors. *Please, do not forget to specify branch!*
